@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jokenpo — jogo moderno de pedra, papel e tesoura."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Jokenpo</title>
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="hero">
+        <span class="tag">Rock • Paper • Scissors</span>
+        <h1>Jokenpo</h1>
+        <p>
+          Escolha sua jogada, enfrente a máquina e acompanhe seu desempenho.
+        </p>
+      </section>
+
+      <section class="score-panel">
+        <div class="score-item player-score">
+          <span>Você</span>
+          <strong id="human-score">0</strong>
+        </div>
+
+        <div class="score-divider">VS</div>
+
+        <div class="score-item machine-score">
+          <span>Máquina</span>
+          <strong id="machine-score">0</strong>
+        </div>
+      </section>
+
+      <section class="stats-panel">
+        <div>
+          <span>Rodadas</span>
+          <strong class="total-rounds">0</strong>
+        </div>
+
+        <div>
+          <span>Vitórias</span>
+          <strong class="total-wins">0</strong>
+        </div>
+
+        <div>
+          <span>Empates</span>
+          <strong class="total-draws">0</strong>
+        </div>
+
+        <div>
+          <span>Aproveitamento</span>
+          <strong class="win-rate">0%</strong>
+        </div>
+      </section>
+
+      <section class="arena">
+        <div class="display-card player-display">
+          <span>Sua escolha</span>
+          <strong class="human-choice">?</strong>
+        </div>
+
+        <div class="result-card">
+          <span>Resultado da rodada</span>
+          <h2 class="result">Faça sua jogada</h2>
+        </div>
+
+        <div class="display-card machine-display">
+          <span>Máquina</span>
+          <strong class="machine-choice">?</strong>
+        </div>
+      </section>
+
+      <section class="play-section">
+        <div class="section-title">
+          <span></span>
+          <p>Escolha sua jogada</p>
+          <span></span>
+        </div>
+
+        <div class="buttons">
+          <button class="choice-button rock-button" data-choice="rock">
+            <span>✊</span>
+            Pedra
+          </button>
+
+          <button class="choice-button paper-button" data-choice="paper">
+            <span>🖐️</span>
+            Papel
+          </button>
+
+          <button class="choice-button scissors-button" data-choice="scissors">
+            <span>✌️</span>
+            Tesoura
+          </button>
+        </div>
+      </section>
+
+      <section class="rule-card">
+        <strong>Regra do jogo:</strong>
+        <span
+          >Pedra vence tesoura, tesoura vence papel e papel vence pedra.</span
+        >
+      </section>
+
+      <section class="actions">
+        <button class="new-game-button">Novo jogo</button>
+        <button class="clear-history-button">Limpar histórico</button>
+        <button class="reset-all-button">Resetar tudo</button>
+      </section>
+
+      <section class="history-section">
+        <div class="history-header">
+          <h3>Histórico</h3>
+          <span class="rounds-count">0 rodadas</span>
+        </div>
+
+        <div class="history-list">
+          <p class="empty-message">Nenhuma rodada jogada ainda.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
